@@ -4,29 +4,148 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GymControl - Sistema de Administración</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: #ffffff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+        }
+        header p {
+            max-width: 720px;
+            margin: 0 auto 15px auto;
+            font-size: 1.1rem;
+            color: #e2e8f0;
+        }
+        .btn-cta {
+            display: inline-block;
+            background-color: #f97316;
+            color: #ffffff;
+            padding: 14px 32px;
+            font-size: 1.05rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(249, 115, 22, 0.4);
+        }
+        .banner-img {
+            max-width: 850px;
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+            display: block;
+            margin: 0 auto;
+        }
+        main {
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .card-section {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #0f172a;
+            margin-bottom: 15px;
+            border-left: 5px solid #f97316;
+            padding-left: 12px;
+        }
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .beneficio-item {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .beneficio-item h3 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        footer {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 40px;
+        }
+        footer h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+        footer p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+    </style>
 </head>
 <body>
     <header>
         <h1>GymControl: Transforma la gestión de tu gimnasio</h1>
         <p>El sistema integral diseñado para automatizar inscripciones, controlar mensualidades sin errores y agilizar el acceso diario de tus socios.</p>
         <p><strong>¡Digitaliza tu gimnasio hoy mismo y lleva el control total desde un solo lugar!</strong></p>
-        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Banner de gimnasio moderno administrado con GymControl" width="100%">
+        <a href="#contacto" class="btn-cta">Comienza ahora</a>
+        <img class="banner-img" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80" alt="Banner de gimnasio moderno administrado con GymControl">
     </header>
 
     <main>
-        <section>
+        <section class="card-section">
             <h2>¿Por qué utilizar GymControl?</h2>
-            <p>Llevar el control en libretas o hojas de cálculo dispersas genera pérdida de ingresos, filas en recepción y olvidos en los cobros. GymControl centraliza toda la operación diaria en una plataforma rápida y fácil de usar.</p>
+            <p>Llevar el control en libretas o hojas de cálculo dispersas genera pérdida de ingresos, filas en recepción y olvidos en los cobros. GymControl centraliza toda la operación diaria en una plataforma rápida, moderna y fácil de usar.</p>
         </section>
 
-        <section>
+        <section class="card-section">
             <h2>Beneficios principales para tu negocio y tus clientes</h2>
-            <ul>
-                <li><strong>Control automático de mensualidades:</strong> Detecta al instante qué socios están al corriente y recibe alertas antes de que venzan sus suscripciones.</li>
-                <li><strong>Acceso ágil sin filas:</strong> Registra la asistencia diaria en segundos mediante código QR o credencial digital.</li>
-                <li><strong>Historial e inscripciones organizadas:</strong> Consulta expedientes de clientes, pagos realizados y estadísticas de asistencia en cualquier momento.</li>
-            </ul>
+            <div class="beneficios-grid">
+                <div class="beneficio-item">
+                    <h3>Control de mensualidades</h3>
+                    <p>Detecta al instante qué socios están al corriente y recibe alertas automáticas antes de que venzan sus suscripciones.</p>
+                </div>
+                <div class="beneficio-item">
+                    <h3>Acceso ágil sin filas</h3>
+                    <p>Registra la asistencia diaria en segundos mediante código QR o credencial digital desde recepción.</p>
+                </div>
+                <div class="beneficio-item">
+                    <h3>Historial organizado</h3>
+                    <p>Consulta expedientes de clientes, pagos realizados y estadísticas de asistencia en cualquier momento.</p>
+                </div>
+            </div>
         </section>
     </main>
+
+    <footer id="contacto">
+        <h3>Contacto y Soporte</h3>
+        <p>Correo: contacto@gymcontrol-sistema.com</p>
+        <p>Teléfono: (618) 555-0194 | Durango, Dgo.</p>
+        <p>Horario de atención: Lunes a Viernes de 9:00 a 18:00 hrs</p>
+    </footer>
 </body>
 </html>
