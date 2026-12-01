@@ -1,0 +1,11 @@
+Nombre del proyecto:
+Sistema de Administración para Gimnasio (GymControl)
+
+Problema que resuelve:
+Actualmente, el gimnasio lleva el control de socios, pagos de mensualidades y registro de asistencia de forma manual, lo que provoca errores en cobros, pérdida de información y filas en la entrada.
+
+Objetivo:
+Implementar un sistema digital que automatice las inscripciones, gestione los vencimientos de mensualidades y registre la asistencia diaria de los clientes de manera rápida y segura.
+
+Descripción del proyecto:
+Plataforma web intuitiva diseñada para administradores y recepcionistas de gimnasios, permitiendo dar de alta nuevos clientes, controlar estados de cuenta, enviar alertas de pago y registrar el acceso mediante código QR o credencial.
